@@ -8,7 +8,7 @@ Combat-heavy scenes, especially in **Luciphilus**, may transition into a separat
 
 Via Occulta uses **one canonical shared world map / area graph**. Luciphilus, Tenebrio, and Opiphilus are role lenses on the same towns, roads, gates, villages, guild halls, caves, ruins, and dungeons, not separate overworlds or duplicate per-game maps.
 
-A location has one canonical identity in the shared world. Each game line changes what is visible, risky, useful, or available there: actors, jobs, prompts, routes, combat, escort requests, shops, guild services, repairs, and unlock states.
+A location has one canonical identity in the shared world. Via Occulta is **one release with three professions**, not three separate games. A chosen path changes what is visible, risky, useful, or available there: actors, jobs, prompts, routes, combat, escort requests, shops, guild services, repairs, and unlock states. Older references below to game lines mean these profession lenses, not separate releases.
 
 ---
 
@@ -171,7 +171,7 @@ Opiphilus is about the people who make survival possible. Blacksmiths, herbalist
 
 Opiphilus characters are strong inside settlements, guild halls, shops, workshops, markets, and villages, but fragile outside settled safe zones. They do not normally roam dangerous roads alone. When Opiphilus needs to reach another village, buy local goods, access a workshop, open a guild job, or move craft cargo, they post an escort request at a guild, gate, market, or village notice point.
 
-When a Luciphilus player accepts the request, the Opiphilus traveler becomes visible at the origin guild or gate and can be escorted through the shared route. On arrival, Opiphilus gains access to destination-specific shops, guild jobs, crafting stations, orders, recipes, repairs, and restoration projects.
+An escort contract can be fulfilled by a suitable NPC or through optional later player interaction; multiplayer is never required. When a Luciphilus player accepts a request, the traveler appears at the origin guild or gate for the journey. On arrival, destination-specific shops, guild jobs, crafting stations, orders, recipes, repairs, and restoration projects can become available.
 
 Opiphilus contributes:
 
@@ -327,7 +327,7 @@ Identity:
 
 ## Shared-World Loop
 
-The three game lines should reinforce one another. Listed in roster order, the contribution beats are:
+The three professions should reinforce one another through NPCs and solo contracts as well as any optional future player exchange. A single offline player can progress without waiting for another player. Listed in roster order, the contribution beats are:
 
 1. **Tenebrio discovers** a hidden shrine route, forbidden door, monster disguise, or map fragment.
 2. **Opiphilus creates demand** for the route through a delivery, repair, trade order, village shop need, guild job, craft request, or settlement reopening.
@@ -533,6 +533,30 @@ Associated with:
 
 The first playable region should be small, readable, and grounded in available art. Use plain source-derived placeholder names until final canon names are chosen.
 
+**First Route remains the inciting mainland story and first mainland road.** The optional Court of the Lost Bell tutorial below precedes it; skipping that tutorial does not skip the First Route premise. The Postern shortcut is distinct from the later Ruins Gate, which the town reopens in the first story arc.
+
+### Optional prologue: Court of the Lost Bell
+
+A guide meets the player among the remnants of a court, not a required full castle region. A bell is silent, a charter is missing, and the guide asks for help rather than naming a savior. In the proposed tutorial prototype, the player finds the **pantry ring**, meets the **Drain keeper**, retrieves **one charter seal from the vault**, and rings the **Beacon bell**. This opens the **Postern shortcut**; its open state persists for return travel to the **Sluice Yard**. North out of the Postern leads toward **Old Milepost Ford**, the market, and the Guild, where First Route's failing rite and vanished caravans begin the mainland story. The Postern is not Ruins Gate.
+
+The guide witnesses a personal path oath after the trial. The bell's silence and the keeper's account offer clues but do not settle who is rerouting the roads. This is a story/design proposal: do not infer that every step, save state, or platform feature is implemented in the web pilot or the Playdate build.
+
+### Paths, guilds, and the oath
+
+After the trial, choose one primary profession; the oath gives the player a personal stake rather than making them the chosen one. Each path has two guild expressions that share that path's rank, not separate classes:
+
+| Profession | Work | Paired guild expressions | First Route choice |
+|---|---|---|---|
+| **Tenebrio** | discovers | **Veilkeepers** practice rites; **Wayfinders** scout and map | Read the chapel's obscured signs or scout the under-route to bring back a map fragment. |
+| **Luciphilus** | secures | **Lantern Company** escorts; **Wardens** defend | Guard the repair traveler or defend the road against its first threat. |
+| **Opiphilus** | rebuilds | **Apothecaries** make potions; **Bellwrights** repair | Prepare a practical supply or repair the failing route fixture for the worksite. |
+
+These are usable choices and distinct emphases, not a requirement to play three characters. Other workers can provide the missing contributions in a solo story. The road's mystery remains unresolved whichever oath is chosen.
+
+The proposed progression is primary path ranks **1–10** after the trial, with secondary skills capped at **3 each**. Deliberate relevant work earns **10 XP per rank**; incidental repetition should not imply automatic advancement. Both guild expressions use their shared primary path rank. Secondary learning does not erase the primary identity, and switching the primary path is not assumed or offered without an explicit policy. For example, a Luciphilus can make a basic tonic and map landmarks without becoming an Apothecary or Wayfinder master. Mastery may grant privileged crafting; fair solo shops and contracts must supply needed items, with trade or auction a later optional possibility. Skill items per rank are separate game data being authored elsewhere; this bible does not prescribe a table.
+
+**Design brainstorm, not a locked implementation:** (1) a single oath with free basic cross-skills emphasizes identity and solo resilience; (2) a guild mentor chosen within the oath emphasizes character and favors but risks obscuring the shared rank; (3) a rotating contract board exposes all three kinds of work while keeping mastery path-bound, but risks diluting the oath. **Playtest question:** can a solo player explain their chosen path and complete First Route using fair access to other professions' essentials without feeling forced into multiplayer or a different class?
+
 ### Core locations
 
 | Location | Area Type | Production Rationale |
@@ -554,7 +578,7 @@ The player loop:
 
 1. Tenebrio maps the changed route beneath Chapel Ruins.
 2. Opiphilus posts a request to move route-repair materials, lantern glass, and a guild craft worker from Shrine-Town Hub to the Guild Hall and Workshops or Ruins Gate worksite.
-3. Luciphilus accepts the escort at the Shrine-Town Hub guild or gate board, making the Opiphilus traveler visible at the departure point.
+3. A Luciphilus player or suitable NPC accepts the escort at the Shrine-Town Hub guild or gate board, making the Opiphilus traveler visible at the departure point.
 4. Luciphilus escorts the traveler across Road and Forest and clears the first route threat in Dungeon Rooms.
 5. Opiphilus restores the Guild Hall and Workshops forge, repairs the Shrine-Town Hub route fixture, and unlocks destination services such as local shops, guild jobs, craft stations, and repair work.
 6. The town reopens Ruins Gate.
